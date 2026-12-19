@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:312E81&height=180&section=header&text=Salman%20Khan&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=Flutter%20%26%20MERN%20Stack%20Developer&descSize=17&descAlignY=66" width="100%" alt="Salman Khan, Flutter and MERN Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:312E81&height=180&section=header&text=Salman%20Khan&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=Flutter%20and%20MERN%20Stack%20Developer&descSize=17&descAlignY=66" width="100%" alt="Salman Khan, Flutter and MERN Stack Developer"/>
  
 <br/><br/>
  
