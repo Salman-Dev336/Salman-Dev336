@@ -1,80 +1,30 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:8B5CF6,100:06B6D4&height=220&section=header&text=Salman%20Khan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20MERN%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
-
-<br/>
-
-Building modern mobile applications with scalable backend services.
-Focused on **Flutter · FastAPI · Firebase** and clean UI/UX.
-
-<br/>
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:312E81&height=180&section=header&text=Salman%20Khan&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=Flutter%20%26%20MERN%20Stack%20Developer&descSize=17&descAlignY=66" width="100%" alt="Salman Khan, Flutter and MERN Stack Developer"/>
+ 
+<br/><br/>
+ 
+I build modern mobile apps with clean UI/UX and scalable backends,<br/>
+working mainly with **Flutter**, **FastAPI** and **Firebase**.
+ 
+<a href="https://www.linkedin.com/in/salman-khan-b79359358"><img src="https://img.shields.io/badge/LinkedIn-312E81?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:salmantechhub336@gmail.com"><img src="https://img.shields.io/badge/Email-312E81?style=for-the-badge" alt="Email"/></a>
+<!-- Add your real link, then move this line out of the comment:
+<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-312E81?style=for-the-badge" alt="Portfolio"/></a>
+-->
+ 
+<br/><br/>
+ 
+### Tech Stack
+ 
+<img src="https://skillicons.dev/icons?i=flutter,dart,fastapi,python,firebase,mongodb,react,nodejs,git,github&theme=dark" alt="Flutter, Dart, FastAPI, Python, Firebase, MongoDB, React, Node.js, Git, GitHub"/>
+ 
+<br/><br/>
+ 
+### GitHub
+ 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Salman-Dev336&show_icons=true&hide_rank=true&hide_border=true&border_radius=10&bg_color=0F172A&title_color=A5B4FC&icon_color=818CF8&text_color=CBD5E1" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Salman-Dev336&layout=compact&hide_border=true&border_radius=10&bg_color=0F172A&title_color=A5B4FC&text_color=CBD5E1" alt="Most used languages"/>
+ 
 </div>
-
----
-
-<div align="center">
-
-### 🛠 Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
-</p>
-
-</div>
-
----
-
-
-
-<div align="center">
-
-### 📊 GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=Salman-Dev336&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=06B6D4&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Salman-Dev336&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=8B5CF6&text_color=c9d1d9" width="42%"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Salman-Dev336&theme=tokyonight&hide_border=true&background=00000000&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6" width="60%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Salman-Dev336&theme=tokyo-night&hide_border=true&bg_color=00000000&color=06B6D4&line=8B5CF6&point=4F46E5" width="95%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🔗 Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/salman-khan-b79359358"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=flat&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:salmantechhub336@gmail.com"><img src="https://img.shields.io/badge/Email-06B6D4?style=flat&logo=gmail&logoColor=white"/></a>
-</p>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:4F46E5&height=120&section=footer"/>
-
-<div align="center">
-<sub>Thanks for stopping by ✨</sub>
-</div>
+ 
